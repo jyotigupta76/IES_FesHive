@@ -1,12 +1,103 @@
-# React + Vite
+# 🎉 IES FestHive
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-IES%20FestHive-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MERN-Stack-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Project-Group-blue?style=for-the-badge" />
+</p>
 
-Currently, two official plugins are available:
+<p align="center">
+  <b>🎊 A MERN Stack Based College Event & Festival Management Platform 🎊</b>
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 📌 About The Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🎪 **IES FestHive** is a MERN Stack-based web application developed as a **Group Project** to provide a centralized platform for managing and exploring college events, fests, and activities.
+
+The platform is designed with a modern and user-friendly interface where users can explore events and access important event-related information.
+
+The project follows the **MERN Stack architecture**, using React.js for the frontend, Node.js and Express.js for the backend, and MongoDB for database management.
+
+---
+
+## 🛠️ Technology Stack
+
+### 💻 Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css,js" height="45"/>
+</p>
+
+- ⚛️ React.js
+- 🌐 HTML
+- 🎨 CSS
+- 📜 JavaScript
+
+### ⚙️ Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" height="45"/>
+</p>
+
+- 🟢 Node.js
+- 🚂 Express.js
+
+### 🗄️ Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb" height="45"/>
+</p>
+
+- 🍃 MongoDB
+
+### 🔧 Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm" height="45"/>
+</p>
+
+- Git
+- GitHub
+- VS Code
+- npm
+
+---
+
+## ✨ Key Features
+
+🎯 **Event Discovery**  
+Users can explore available and upcoming college events.
+
+📅 **Event Information**  
+Users can view important details related to events and festivals.
+
+🎨 **User-Friendly Interface**  
+Interactive and responsive React-based frontend.
+
+🔗 **Frontend & Backend Integration**  
+React frontend communicates with the Node.js/Express backend through APIs.
+
+🗄️ **Database Management**  
+MongoDB is used to store and manage application data.
+
+👥 **Group Collaboration**  
+The project was developed collaboratively by a team.
+
+---
+
+## 🏗️ Project Architecture
+
+```text
+                 🎉 IES FestHive
+                       │
+          ┌────────────┴────────────┐
+          │                         │
+     💻 Frontend                ⚙️ Backend
+     React.js                 Node.js
+          │                    Express.js
+          │                         │
+          └────────────┬────────────┘
+                       │
+                  🗄️ MongoDB
